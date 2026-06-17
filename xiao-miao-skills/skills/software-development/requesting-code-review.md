@@ -1,0 +1,19 @@
+# 代码审查请求
+
+> **技能名称:** `requesting-code-review`
+> **分类:** `software-development`
+> **标签:** `software-development coding dev`
+
+## 描述
+
+在提交前进行自动化验证管线——静态安全扫描、基线回归检查、独立审查代理、自动修复循环。
+
+## 使用场景
+
+- 适用于 software-development 领域的专业任务
+- 可通过 Hermes Agent 直接调用
+- 与其他相关技能组合使用效果更佳
+
+## 相关技能
+
+在 `skills/software-development/` 目录下浏览同分类的其他技能。
