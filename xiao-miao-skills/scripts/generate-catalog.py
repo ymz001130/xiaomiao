@@ -24,6 +24,14 @@ CATEGORY_NAMES = {
     "troubleshooting": "🔧 故障排查",
     "fallback-chain-repair": "🔄 Fallback 修复",
     "knowledge-base": "🧠 知识库",
+    "openclaw-imports": "📦 OpenClaw 导入技能",
+    "autonomous-ai-agents": "🤖 自主 AI Agent",
+    "safety": "🛡️ 安全护栏",
+    "security": "🔒 安全工具",
+    "smart-home": "🏠 智能家居",
+    "red-teaming": "⚔️ 红队测试",
+    "automation": "🔧 自动化工具",
+    "hermes-agent": "⚙️ Hermes 配置",
 }
 
 CATEGORY_ORDER = [
@@ -32,6 +40,10 @@ CATEGORY_ORDER = [
     "media", "github", "productivity", "windows", "email",
     "mlops", "web", "troubleshooting", "fallback-chain-repair",
     "knowledge-base",
+    "openclaw-imports",
+    "autonomous-ai-agents",
+    "safety", "security", "smart-home", "red-teaming",
+    "automation", "hermes-agent",
 ]
 
 def read_skill_title(category, filename):

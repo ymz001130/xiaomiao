@@ -17,6 +17,9 @@ CATEGORY_ICONS = {
     "github": "🌐", "productivity": "📋", "windows": "🪟",
     "email": "✉️", "mlops": "🤖", "web": "🌍",
     "troubleshooting": "🔧", "fallback-chain-repair": "🔄", "knowledge-base": "🧠",
+    "openclaw-imports": "📦", "autonomous-ai-agents": "🤖",
+    "safety": "🛡️", "security": "🔒", "smart-home": "🏠",
+    "red-teaming": "⚔️", "automation": "🔧", "hermes-agent": "⚙️",
 }
 
 def collect_stats():

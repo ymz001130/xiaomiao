@@ -5,8 +5,8 @@
 **100+ AI 技能集合 · Hermes Agent 驱动的全能助手**
 
 ![License](https://img.shields.io/badge/license-MIT-blue)
-![Skills](https://img.shields.io/badge/skills-100%2B-orange)
-![Category](https://img.shields.io/badge/categories-18-brightgreen)
+![Skills](https://img.shields.io/badge/skills-205-blue)
+![Category](https://img.shields.io/badge/categories-26-brightgreen)
 ![Status](https://img.shields.io/badge/status-active-success)
 
 ---
@@ -15,7 +15,7 @@
 
 ## 📖 这是什么？
 
-**小喵技能宝典**是小喵（基于 Hermes Agent 的 AI 助手）拥有的全部技能集合。涵盖 **100+ 项专业技能**：
+**小喵技能宝典**是小喵（基于 Hermes Agent 的 AI 助手）拥有的全部技能集合。收藏涵盖 **205 项专业技能**，覆盖 26 个领域：
 
 - 🔬 **学术研究** — 论文发表、临床方案审阅、系统综述
 - 📚 **研究工具** — 文献检索、统计分析、贝叶斯建模、可视化
@@ -57,7 +57,15 @@ xiao-miao-skills/
 │   ├── web/             ─ 网络工具 (2)
 │   ├── troubleshooting/ ─ 故障排查 (2)
 │   ├── fallback-chain-repair/  ─ Fallback 修复 (1)
-│   └── knowledge-base/  ─ 知识库 (1)
+│   ├── knowledge-base/  ─ 知识库 (1)
+│   ├── openclaw-imports/  ─ OpenClaw 导入 (86)
+│   ├── autonomous-ai-agents/  ─ 自主 AI Agent (4)
+│   ├── safety/          ─ 安全护栏 (1)
+│   ├── security/        ─ 安全工具 (1)
+│   ├── smart-home/      ─ 智能家居 (1)
+│   ├── red-teaming/     ─ 红队测试 (1)
+│   ├── automation/      ─ 自动化工具 (1)
+│   └── hermes-agent/    ─ Hermes 配置 (1)
 ├── docs/                  ─ 文档
 │   ├── architecture.md
 │   └── development.md
