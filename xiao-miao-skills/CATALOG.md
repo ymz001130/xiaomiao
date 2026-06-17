@@ -1,6 +1,6 @@
 # 🐱 小喵技能全目录
 
-> 共 109 项技能，覆盖 18 个领域
+> 共 205 项技能，覆盖 26 个领域
 
 ---
 
@@ -338,7 +338,3 @@
 | 技能名称 | 说明 |
 |----------|------|
 | [`hermes-config-editing`](skills/hermes-agent/hermes-config-editing.md) | 常见 config.yaml 坑和修复——Gateway 运行时覆盖、未知 key 导致 warning、patch 限制等。 |
-
----
-
-**总计: 205 项技能**
